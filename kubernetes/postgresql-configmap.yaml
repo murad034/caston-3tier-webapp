@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgresql-config
+  namespace: bmi-health-app
+  labels:
+    app: postgresql
+    tier: database
+data:
+  POSTGRES_DB: bmi_health_db
+  POSTGRES_USER: bmiuser
